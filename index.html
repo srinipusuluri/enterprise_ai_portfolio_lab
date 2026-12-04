@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ten portfolio-grade enterprise AI, Agentic AI, Salesforce and MCP projects designed for senior architect and AI engineering roles.">
+<title>Enterprise AI Portfolio Lab | 10 Career-Defining Projects</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x2='1' y2='1'%3E%3Cstop stop-color='%2300d4ff'/%3E%3Cstop offset='1' stop-color='%237c5cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='%230b1020'/%3E%3Cpath d='M50 12 84 31v38L50 88 16 69V31z' fill='none' stroke='url(%23g)' stroke-width='7'/%3E%3Ccircle cx='50' cy='50' r='12' fill='url(%23g)'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#080d19;--panel:#101a2c;--panel2:#14223a;--text:#edf4ff;--muted:#9eafc9;--line:rgba(166,190,230,.16);--accent:#53d8ff;--accent2:#9a7bff;--good:#62e6b5;--shadow:0 18px 55px rgba(0,0,0,.28);--chip:rgba(83,216,255,.10)}
+[data-theme="light"]{--bg:#f3f6fc;--panel:#fff;--panel2:#edf2fb;--text:#15213a;--muted:#5c6b85;--line:rgba(35,55,90,.14);--accent:#087eae;--accent2:#6845d8;--good:#087d5c;--shadow:0 16px 45px rgba(31,55,95,.10);--chip:rgba(8,126,174,.09)}
+[data-theme="violet"]{--bg:#100c1e;--panel:#1b1530;--panel2:#261d40;--text:#f5efff;--muted:#b9accf;--line:rgba(210,184,255,.16);--accent:#c0a0ff;--accent2:#ff8cc8;--good:#83e6bd;--shadow:0 18px 55px rgba(0,0,0,.32);--chip:rgba(192,160,255,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,color-mix(in srgb,var(--accent2) 17%,transparent),transparent 34%),radial-gradient(ellipse at 90% 8%,color-mix(in srgb,var(--accent) 13%,transparent),transparent 30%),var(--bg);color:var(--text);font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+a{color:var(--accent)}button,input{font:inherit}.wrap{max-width:1320px;margin:auto;padding:24px 26px 70px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0 24px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.02em}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#07101d;font-size:21px;box-shadow:0 8px 25px color-mix(in srgb,var(--accent) 25%,transparent)}.brand small{display:block;color:var(--muted);font-weight:500;letter-spacing:.12em;text-transform:uppercase;font-size:10px}.actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.btn,.theme{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:12px;padding:9px 13px;cursor:pointer}.btn:hover,.theme:hover{border-color:var(--accent);transform:translateY(-1px)}.hero{padding:46px 0 34px;display:grid;grid-template-columns:1.35fr .65fr;gap:34px;align-items:center}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.18em;font-weight:800;font-size:11px}.hero h1{font-size:clamp(38px,5.4vw,68px);line-height:1.04;letter-spacing:-.055em;margin:14px 0 18px;max-width:850px}.gradient{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:17px;max-width:760px;margin:0}.hero-card{border:1px solid var(--line);background:linear-gradient(145deg,var(--panel),color-mix(in srgb,var(--panel2) 80%,transparent));padding:23px;border-radius:22px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero-card:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:var(--accent2);filter:blur(85px);opacity:.2;right:-65px;top:-75px}.hero-card strong{font-size:38px;display:block;line-height:1.1}.hero-card span{color:var(--muted);font-size:13px}.metric-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:18px}.metric{padding:13px;border-radius:14px;background:var(--panel2);border:1px solid var(--line)}.metric b{font-size:20px;display:block}.metric small{color:var(--muted)}.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:32px 0 17px}.section-head h2{font-size:25px;letter-spacing:-.03em;margin:0}.section-head p{color:var(--muted);margin:4px 0 0}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 20px}.search{flex:1;min-width:220px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;color:var(--text);outline:none}.search:focus{border-color:var(--accent)}.filter{background:var(--panel);color:var(--muted);border:1px solid var(--line);padding:10px 13px;border-radius:12px;cursor:pointer}.filter.active{background:var(--chip);color:var(--accent);border-color:var(--accent)}.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.project{border:1px solid var(--line);background:linear-gradient(150deg,var(--panel),color-mix(in srgb,var(--panel2) 55%,var(--panel)));border-radius:20px;padding:21px;box-shadow:var(--shadow);transition:.2s;min-width:0}.project:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 55%,var(--line))}.p-top{display:flex;align-items:flex-start;gap:13px}.num{width:42px;height:42px;flex:0 0 42px;border-radius:13px;background:var(--chip);color:var(--accent);display:grid;place-items:center;font-weight:900}.p-title{font-size:19px;font-weight:800;line-height:1.25;letter-spacing:-.02em}.p-sub{color:var(--muted);font-size:12px;margin-top:5px}.p-desc{color:var(--muted);margin:15px 0 14px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{font-size:11px;color:var(--accent);background:var(--chip);border:1px solid color-mix(in srgb,var(--accent) 18%,transparent);padding:4px 8px;border-radius:999px}.project details{border-top:1px solid var(--line);margin-top:16px;padding-top:12px}.project summary{cursor:pointer;font-weight:700;color:var(--text);list-style:none;display:flex;justify-content:space-between;align-items:center}.project summary:after{content:"＋";color:var(--accent);font-size:18px}.project details[open] summary:after{content:"−"}.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:13px}.detail h4{font-size:11px;color:var(--accent);text-transform:uppercase;letter-spacing:.12em;margin:0 0 6px}.detail ul{padding-left:17px;margin:0;color:var(--muted);font-size:13px}.detail li{margin:4px 0}.deliverable{margin-top:13px;padding:12px 13px;background:var(--panel2);border-radius:12px;color:var(--muted);font-size:13px}.deliverable b{color:var(--good)}.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.phase{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}.phase .step{color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:800}.phase h3{margin:7px 0;font-size:16px}.phase p{margin:0;color:var(--muted);font-size:13px}.matrix{width:100%;border-collapse:collapse;background:var(--panel);border-radius:16px;overflow:hidden;border:1px solid var(--line);font-size:13px}.matrix th,.matrix td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}.matrix th{color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:.1em;background:var(--panel2)}.matrix td{color:var(--muted)}.matrix td:first-child{color:var(--text);font-weight:700}.yes{color:var(--good)!important;font-weight:800}.callout{margin-top:25px;padding:20px;border:1px solid color-mix(in srgb,var(--accent) 35%,var(--line));background:linear-gradient(120deg,var(--chip),transparent);border-radius:18px}.callout h3{margin:0 0 6px}.callout p{margin:0;color:var(--muted)}footer{padding:28px 0 0;color:var(--muted);font-size:12px;text-align:center}.hidden{display:none!important}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.projects{grid-template-columns:1fr}.roadmap{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.wrap{padding:15px 14px 45px}.topbar{align-items:flex-start}.brand{font-size:13px}.actions{justify-content:flex-end}.hero{padding-top:25px}.hero h1{font-size:42px}.detail-grid{grid-template-columns:1fr}.roadmap{grid-template-columns:1fr 1fr}.section-head{display:block}.matrix{font-size:11px}.matrix th,.matrix td{padding:9px 8px}}
+</style>
+</head>
+<body data-theme="dark">
+<div class="wrap">
+<header class="topbar">
+  <div class="brand"><div class="logo">✦</div><div>ENTERPRISE AI PORTFOLIO LAB<small>Architect • Engineer • Forward Deployed</small></div></div>
+  <div class="actions">
+    <button class="btn" onclick="window.print()">↗ Export / Print</button>
+    <select class="theme" id="theme" aria-label="Choose theme" onchange="document.body.dataset.theme=this.value">
+      <option value="dark">Midnight</option><option value="light">Light</option><option value="violet">Violet</option>
+    </select>
+  </div>
+</header>
+
+<section class="hero">
+ <div>
+  <div class="eyebrow">A build-first career accelerator</div>
+  <h1>Build the systems.<br><span class="gradient">Become the architect.</span></h1>
+  <p>Ten production-minded projects that combine enterprise AI, Agentic workflows, RAG, MCP, Salesforce, cloud engineering and platform reliability. Build them as one connected portfolio—not ten disconnected demos.</p>
+ </div>
+ <aside class="hero-card">
+  <strong>10 projects</strong><span>One integrated enterprise AI portfolio</span>
+  <div class="metric-grid">
+   <div class="metric"><b>8–12</b><small>weeks suggested build</small></div>
+   <div class="metric"><b>25+</b><small>core skill areas</small></div>
+   <div class="metric"><b>3</b><small>target career tracks</small></div>
+   <div class="metric"><b>1</b><small>deployable reference platform</small></div>
+  </div>
+ </aside>
+</section>
+
+<div class="section-head">
+ <div><h2>Project portfolio</h2><p>Search, filter and expand each project for architecture, implementation and proof of work.</p></div>
+</div>
+<div class="toolbar">
+ <input class="search" id="search" placeholder="Search projects, skills, tools…" oninput="filterProjects()" aria-label="Search projects">
+ <button class="filter active" data-filter="all" onclick="setFilter('all',this)">All 10</button>
+ <button class="filter" data-filter="agentic" onclick="setFilter('agentic',this)">Agentic AI</button>
+ <button class="filter" data-filter="salesforce" onclick="setFilter('salesforce',this)">Salesforce</button>
+ <button class="filter" data-filter="platform" onclick="setFilter('platform',this)">AI Platform</button>
+ <button class="filter" data-filter="rag" onclick="setFilter('rag',this)">RAG & MCP</button>
+</div>
+
+<section class="projects" id="projects">
+<article class="project" data-cat="agentic rag" data-search="enterprise agentic operations command center multi agent langgraph planner supervisor tools mcp python fastapi">
+ <div class="p-top"><div class="num">01</div><div><div class="p-title">Enterprise Agentic Operations Command Center</div><div class="p-sub">Target: AI Architect · Agentic AI Engineer · FDE</div></div></div>
+ <p class="p-desc">A governed multi-agent workspace that receives a business objective, plans work, delegates to specialist agents, uses enterprise tools and produces an auditable outcome with human approval.</p>
+ <div class="chips"><span class="chip">LangGraph</span><span class="chip">MCP</span><span class="chip">Python</span><span class="chip">Multi-agent</span><span class="chip">Human approval</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Supervisor / planner agent with bounded execution loop</li><li>Research, CRM, analytics and document specialist agents</li><li>MCP tool registry with typed input/output schemas</li><li>Approval gates, retries, timeouts and task state store</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>Python, FastAPI, LangGraph, Pydantic</li><li>PostgreSQL, Redis, event queue</li><li>Docker, AWS or Azure, Terraform</li><li>OpenTelemetry traces and structured logs</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> Live multi-agent demo, architecture diagram, tool contracts, trace walkthrough, threat model and benchmark showing task success and cost per run.</div></details>
+</article>
+
+<article class="project" data-cat="salesforce agentic" data-search="salesforce agentforce service cloud contact center case management omni channel knowledge data cloud apex lwc">
+ <div class="p-top"><div class="num">02</div><div><div class="p-title">Agentforce Intelligent Service & Contact Center</div><div class="p-sub">Target: Salesforce Architect · Agentforce Solution Architect</div></div></div>
+ <p class="p-desc">An AI-assisted service operation that classifies cases, grounds answers in approved knowledge, recommends next actions, routes work and keeps agents in control.</p>
+ <div class="chips"><span class="chip">Agentforce</span><span class="chip">Service Cloud</span><span class="chip">Omni-Channel</span><span class="chip">Apex / LWC</span><span class="chip">Data Cloud</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Case intake, intent classification and priority prediction</li><li>Agentforce topics, actions and grounding sources</li><li>Knowledge retrieval with citations and fallback</li><li>Omni-Channel routing, supervisor dashboard and escalation</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>Salesforce Service Cloud, Agentforce, Data Cloud</li><li>Apex, LWC, Flow, Prompt Builder</li><li>MuleSoft / REST integration and platform events</li><li>Permission sets, sharing, audit and deployment pipeline</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> Salesforce demo org, working LWC console, action catalog, sequence diagrams, test classes and measurable case deflection / handling-time metrics.</div></details>
+</article>
+
+<article class="project" data-cat="rag" data-search="unified enterprise rag knowledge graph ingestion hybrid search vector database reranker citations multimodal">
+ <div class="p-top"><div class="num">03</div><div><div class="p-title">Unified Enterprise RAG & Knowledge Graph Platform</div><div class="p-sub">Target: GenAI Engineer · RAG Architect · AI Solution Architect</div></div></div>
+ <p class="p-desc">A reusable knowledge layer that ingests Salesforce Knowledge, websites, Git repositories and enterprise documents, then answers with source-grounded citations and freshness controls.</p>
+ <div class="chips"><span class="chip">RAG</span><span class="chip">Hybrid search</span><span class="chip">Reranking</span><span class="chip">Vector DB</span><span class="chip">Knowledge graph</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Connectors, parsing, OCR and metadata normalization</li><li>Chunking experiments and embedding version registry</li><li>BM25 + vector retrieval, fusion and cross-encoder reranking</li><li>Incremental refresh, deletion propagation and citations</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>Python, LlamaIndex or LangChain, FastAPI</li><li>Postgres / pgvector plus OpenSearch or equivalent</li><li>Graph store for entities and relationships</li><li>Evaluation set, retrieval metrics and answer faithfulness</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> Ingestion pipeline, source connectors, retrieval benchmark comparing 3 strategies, citation UI and freshness / deletion test report.</div></details>
+</article>
+
+<article class="project" data-cat="rag agentic platform" data-search="enterprise mcp gateway server tool governance oauth identity policy rate limits audit connectors salesforce slack github">
+ <div class="p-top"><div class="num">04</div><div><div class="p-title">Enterprise MCP Gateway & Tool Marketplace</div><div class="p-sub">Target: MCP Architect · Integration Architect · FDE</div></div></div>
+ <p class="p-desc">A secure control plane for AI agents to discover and invoke approved tools across CRM, ticketing, code, documents and analytics without hard-wiring credentials or business logic into prompts.</p>
+ <div class="chips"><span class="chip">MCP</span><span class="chip">OAuth 2.1</span><span class="chip">API Gateway</span><span class="chip">RBAC</span><span class="chip">Audit</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Tool catalog, schemas, versioning and discovery</li><li>Identity propagation and per-tool authorization policies</li><li>Rate limits, quotas, circuit breakers and secret isolation</li><li>Approval workflow, audit trail and usage analytics</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>Python / TypeScript MCP servers</li><li>FastAPI gateway, OAuth/OIDC, secrets manager</li><li>Salesforce, GitHub, Slack and document connectors</li><li>Policy-as-code, Docker, Kubernetes, Terraform</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> Working MCP server and gateway, 4 connected tools, threat model, auth flow, policy tests and tool latency dashboard.</div></details>
+</article>
+
+<article class="project" data-cat="salesforce agentic" data-search="salesforce data cloud customer 360 revenue cloud sales agent lead account opportunity next best action personalization">
+ <div class="p-top"><div class="num">05</div><div><div class="p-title">Customer 360 Revenue & Sales Intelligence Agent</div><div class="p-sub">Target: Salesforce Enterprise Architect · Data Cloud Architect</div></div></div>
+ <p class="p-desc">A revenue operations solution that unifies customer signals and recommends explainable next-best actions for leads, accounts, opportunities, renewals and expansion.</p>
+ <div class="chips"><span class="chip">Data Cloud</span><span class="chip">Sales Cloud</span><span class="chip">Revenue Cloud</span><span class="chip">RAG</span><span class="chip">Predictive AI</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Customer identity resolution and unified profiles</li><li>Signals from CRM, support, product usage and email</li><li>Lead / churn / expansion propensity with explanations</li><li>Agent recommendations with approval and CRM writeback</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>Salesforce Data Cloud, Sales Cloud, Revenue Cloud</li><li>Agentforce, Prompt Builder, Flow and Apex</li><li>Python model service, feature store and REST APIs</li><li>Data quality, consent, lineage and access controls</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> Customer 360 demo, data model, identity resolution flow, scoring API, next-best-action dashboard and governance documentation.</div></details>
+</article>
+
+<article class="project" data-cat="platform agentic" data-search="llmops ai platform model router gateway observability evaluation guardrails prompt registry cache async cost">
+ <div class="p-top"><div class="num">06</div><div><div class="p-title">LLMOps Platform: Model Router, Evaluation & Observability</div><div class="p-sub">Target: AI Platform Architect · Senior AI Engineer</div></div></div>
+ <p class="p-desc">A shared runtime that routes requests across model providers, applies policies, manages prompts and measures quality, latency, reliability and cost.</p>
+ <div class="chips"><span class="chip">Model routing</span><span class="chip">LLMOps</span><span class="chip">Evaluations</span><span class="chip">Caching</span><span class="chip">Observability</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Provider-agnostic model gateway and fallback routing</li><li>Prompt / model registry with versioned releases</li><li>Offline and online evals, golden datasets and regression tests</li><li>Semantic cache, token budgets, retries and circuit breakers</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>Python, FastAPI, provider SDKs</li><li>Redis, Postgres, queue / worker architecture</li><li>OpenTelemetry, Prometheus and Grafana</li><li>CI/CD, Docker, Kubernetes and Terraform</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> Deployed model gateway, routing policy, eval leaderboard, cost/latency dashboard and failure-injection test results.</div></details>
+</article>
+
+<article class="project" data-cat="agentic rag" data-search="multi agent software delivery copilot forward deployed engineer codebase github issue analysis test generation pull request">
+ <div class="p-top"><div class="num">07</div><div><div class="p-title">Forward-Deployed Engineering Delivery Copilot</div><div class="p-sub">Target: Forward Deployed Engineer · AI Solutions Engineer</div></div></div>
+ <p class="p-desc">A customer-facing engineering copilot that connects to a codebase and business requirements, investigates an issue, proposes an implementation, runs tests and prepares a reviewable change.</p>
+ <div class="chips"><span class="chip">FDE</span><span class="chip">GitHub MCP</span><span class="chip">Code RAG</span><span class="chip">Python</span><span class="chip">CI/CD</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Repository indexing and architecture-aware code search</li><li>Issue-to-plan workflow with human checkpoints</li><li>Code change proposal, test execution and PR creation</li><li>Sandboxed execution and secret-safe tool access</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>Python, LangGraph, MCP, GitHub API</li><li>Tree-sitter / language-aware indexing</li><li>Containers, unit tests, static analysis and CI</li><li>Tracing, artifact capture and approval workflow</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> End-to-end demo from issue to reviewed pull request, test evidence, security boundaries and measured time saved.</div></details>
+</article>
+
+<article class="project" data-cat="platform rag" data-search="responsible ai governance security prompt injection pii evaluation red team guardrails policy lineage">
+ <div class="p-top"><div class="num">08</div><div><div class="p-title">Responsible AI Security, Governance & Red-Team Lab</div><div class="p-sub">Target: Enterprise AI Architect · AI Governance Lead</div></div></div>
+ <p class="p-desc">A reusable assurance layer for AI applications that tests prompt injection, data leakage, unsafe tool use, access control and groundedness before and after release.</p>
+ <div class="chips"><span class="chip">AI security</span><span class="chip">Guardrails</span><span class="chip">PII</span><span class="chip">Red teaming</span><span class="chip">Governance</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Threat model for agents, tools, retrieval and data paths</li><li>Prompt injection and indirect injection test suite</li><li>PII detection, redaction and policy enforcement</li><li>Least privilege, approval gates and immutable audit logs</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>Python test harness and policy engine</li><li>LLM evaluation frameworks and adversarial datasets</li><li>OIDC, RBAC / ABAC, secrets manager</li><li>CI quality gates, dashboards and incident runbooks</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> Reproducible red-team suite, risk register, policy-as-code examples, security scorecard and release gate integrated into CI.</div></details>
+</article>
+
+<article class="project" data-cat="salesforce agentic rag" data-search="conversational voice contact center salesforce service cloud real time transcription summarization sentiment agent assist">
+ <div class="p-top"><div class="num">09</div><div><div class="p-title">Real-Time Voice & Digital Agent Assist</div><div class="p-sub">Target: Contact Center Architect · Conversational AI Architect</div></div></div>
+ <p class="p-desc">A unified voice and messaging experience that transcribes interactions, retrieves policy guidance, summarizes conversations and recommends compliant next actions to human agents.</p>
+ <div class="chips"><span class="chip">Voice AI</span><span class="chip">Streaming</span><span class="chip">Service Cloud</span><span class="chip">RAG</span><span class="chip">Event-driven</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Streaming audio / text event ingestion</li><li>Live transcript, intent and sentiment signals</li><li>Contextual knowledge retrieval and agent assist panel</li><li>Post-interaction summary, disposition and CRM update</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>WebSockets / event streaming and speech APIs</li><li>Python async services, queue and Redis</li><li>Salesforce Service Cloud, LWC and platform events</li><li>Latency budgets, consent, retention and observability</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> Simulated live call demo, transcript-to-case flow, latency measurements, agent UI and responsible recording / retention design.</div></details>
+</article>
+
+<article class="project" data-cat="platform agentic salesforce" data-search="enterprise architecture blueprint integration fabric data mesh event driven api muleSoft kafka identity observability">
+ <div class="p-top"><div class="num">10</div><div><div class="p-title">Enterprise AI Integration & Architecture Blueprint</div><div class="p-sub">Target: Principal / Enterprise Architect · Integration Architect</div></div></div>
+ <p class="p-desc">A reference architecture that connects Salesforce, ERP, data platforms and AI services through governed APIs and events—with clear decisions for sync vs async, resilience, identity and data movement.</p>
+ <div class="chips"><span class="chip">MuleSoft</span><span class="chip">Event-driven</span><span class="chip">Kafka</span><span class="chip">API design</span><span class="chip">Cloud architecture</span></div>
+ <details><summary>Architecture & implementation plan</summary><div class="detail-grid">
+  <div class="detail"><h4>Build</h4><ul><li>Domain APIs, event contracts and canonical data model</li><li>Salesforce-to-ERP order / customer integration</li><li>Outbox, idempotency, DLQ and saga patterns</li><li>Architecture decision records and operational SLOs</li></ul></div>
+  <div class="detail"><h4>Stack</h4><ul><li>MuleSoft or API gateway, Kafka / cloud events</li><li>Salesforce, PostgreSQL and cloud data warehouse</li><li>OAuth / OIDC, secrets and field-level security</li><li>Terraform, CI/CD, tracing and service dashboards</li></ul></div>
+ </div><div class="deliverable"><b>Portfolio proof:</b> Deployable integration demo, C4 diagrams, sequence diagrams, ADRs, failure recovery demo and architecture review presentation.</div></details>
+</article>
+</section>
+
+<section class="section-head"><div><h2>Suggested 10-week execution roadmap</h2><p>Build a connected platform in increments. Prioritize depth and evidence over ten shallow prototypes.</p></div></section>
+<div class="roadmap">
+ <div class="phase"><div class="step">Weeks 1–2 · Foundation</div><h3>Core runtime</h3><p>Project 06 model gateway, Project 03 RAG foundation, common API, auth, Docker and CI/CD.</p></div>
+ <div class="phase"><div class="step">Weeks 3–4 · Agentic layer</div><h3>Agents & tools</h3><p>Project 04 MCP gateway, Project 01 supervisor and specialist agents with human approvals.</p></div>
+ <div class="phase"><div class="step">Weeks 5–7 · Business solutions</div><h3>CRM & FDE</h3><p>Projects 02, 05 and 07: Salesforce workflows, customer intelligence and code delivery copilot.</p></div>
+ <div class="phase"><div class="step">Weeks 8–10 · Enterprise hardening</div><h3>Trust & integration</h3><p>Projects 08–10: security, voice experience, integration blueprint, evaluation and final demos.</p></div>
+</div>
+
+<section class="section-head"><div><h2>Skills-to-project coverage</h2><p>Use this matrix to make sure your portfolio demonstrates the complete job-market skill set.</p></div></section>
+<div style="overflow-x:auto">
+<table class="matrix">
+<thead><tr><th>Skill family</th><th>Projects</th><th>Evidence to demonstrate</th></tr></thead>
+<tbody>
+<tr><td>Python, FastAPI, async, Pydantic</td><td>01, 03, 04, 06, 07, 08</td><td class="yes">APIs, workers, typed contracts</td></tr>
+<tr><td>LLMs, prompting, model selection</td><td>01, 02, 03, 05, 06, 07</td><td class="yes">Model routing, prompts, fallback</td></tr>
+<tr><td>Agentic AI, LangGraph, multi-agent</td><td>01, 02, 05, 07, 09</td><td class="yes">Stateful workflows, delegation, approvals</td></tr>
+<tr><td>RAG, embeddings, vector DB, BM25, reranking</td><td>01, 02, 03, 05, 07, 09</td><td class="yes">Retrieval benchmark and citations</td></tr>
+<tr><td>MCP, tools, OAuth, API gateway</td><td>01, 04, 07</td><td class="yes">Secure MCP servers and gateway</td></tr>
+<tr><td>Salesforce, Agentforce, Apex, LWC, Flow</td><td>02, 05, 09, 10</td><td class="yes">Working org, custom UI, tests</td></tr>
+<tr><td>Data Cloud, Revenue Cloud, MuleSoft</td><td>02, 05, 10</td><td class="yes">Data model and integration flows</td></tr>
+<tr><td>Cloud, Docker, Kubernetes, Terraform</td><td>01, 04, 06, 07, 08, 10</td><td class="yes">Repeatable deployment</td></tr>
+<tr><td>LLMOps, evals, tracing, observability</td><td>01, 03, 06, 08, 09</td><td class="yes">Quality, latency, cost dashboards</td></tr>
+<tr><td>Security, privacy, governance</td><td>02, 04, 05, 08, 09, 10</td><td class="yes">Threat model, RBAC, audit, PII</td></tr>
+<tr><td>Event-driven architecture, resilience</td><td>01, 02, 06, 09, 10</td><td class="yes">Queues, retries, DLQ, SLOs</td></tr>
+</tbody></table>
+</div>
+
+<div class="callout"><h3>How to make these projects count in interviews</h3><p>For every project, publish a concise architecture diagram, a runnable repository, a short demo video, a README with setup steps, automated tests, a measurable evaluation, and an architecture decision record. Use synthetic or public data—never expose customer data, credentials or proprietary source code. Explain trade-offs, failure modes, security boundaries and operating cost, not just the happy-path demo.</p></div>
+<footer>ENTERPRISE AI PORTFOLIO LAB · Designed as a practical build plan for AI Engineer, GenAI Architect, Agentic AI Architect, Salesforce Architect and Forward Deployed Engineer roles.</footer>
+</div>
+<script>
+let activeFilter='all';
+function setFilter(f,el){activeFilter=f;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b===el));filterProjects()}
+function filterProjects(){const q=document.getElementById('search').value.toLowerCase();document.querySelectorAll('.project').forEach(card=>{const cats=card.dataset.cat.split(' ');const matchCat=activeFilter==='all'||cats.includes(activeFilter);const matchText=(card.innerText+' '+card.dataset.search).toLowerCase().includes(q);card.classList.toggle('hidden',!(matchCat&&matchText));})}
+</script>
+</body>
+</html>
